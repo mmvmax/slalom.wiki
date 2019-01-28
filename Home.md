@@ -1,1 +1,7 @@
-Welcome to the slalom wiki!
+[[Описание проекта]]
+
+[[Справочник]]<br>
+[[Истории]]
+
+## Полезные ссылки
+[Русскоязычная шпаргалка по синтаксису Markdown Wiki](https://github.com/sandino/Markdown-Cheatsheet)
